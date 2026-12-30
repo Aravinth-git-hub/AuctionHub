@@ -85,6 +85,13 @@ AuctionHub/
 | **Gallery Curator** | Clara Lindqvist | `clara@auctionhub.demo` | `demo123` |
 | **Horology Enthusiast** | David Okafor | `david@auctionhub.demo` | `demo123` |
 
+
+## Internship Task Reference
+
+This project was developed as part of the Data Alcott Web Development Internship.
+
+Original Internship Task: Bidding & Auction Management – WD-AUC-001
+
 ---
 
 ## Important Limitations (Frontend-Only Simulation)

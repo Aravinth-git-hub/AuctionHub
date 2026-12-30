@@ -1,0 +1,6 @@
+{
+  "name": "AuctionHub",
+  "description": "Bid Smart. Win Big. A complete online auction management platform with live bidding, auto-bid proxy limits, analytics, settlement tracking, and reporting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

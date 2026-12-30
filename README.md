@@ -90,7 +90,7 @@ AuctionHub/
 
 This project was developed as part of the Data Alcott Web Development Internship.
 
-Original Internship Task: Bidding & Auction Management – WD-AUC-001
+Original Internship Task: https://www.freeinternships.in/web-development-internship/web-development-internship-free-bidding-auction-management-wd-auc-001.php
 
 ---
 

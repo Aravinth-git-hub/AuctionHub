@@ -92,6 +92,12 @@ This project was developed as part of the Data Alcott Web Development Internship
 
 Original Internship Task: https://www.freeinternships.in/web-development-internship/web-development-internship-free-bidding-auction-management-wd-auc-001.php
 
+Live Application: https://auctionhub-alpha.vercel.app/
+
+GitHub Repository : https://github.com/Aravinth-git-hub/AuctionHub/
+
+Youtube link : https://youtu.be/kcOuTvmMEcE?si=bzcPMQniR2mSYgaP
+
 ---
 
 ## Important Limitations (Frontend-Only Simulation)
